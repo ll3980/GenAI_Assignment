@@ -1,0 +1,1852 @@
+{
+  "dataset": "SQuAD 1.1 development split",
+  "seed": 42,
+  "examples": 64,
+  "decoding": "greedy",
+  "max_new_tokens": 24,
+  "max_prompt_tokens": 240,
+  "models": {
+    "module9_sft": {
+      "format_matches": 1,
+      "format_rate": 0.015625,
+      "exact_match": 0.4375,
+      "token_f1": 0.534858630952381,
+      "eos_rate": 1.0,
+      "predictions": [
+        {
+          "id": "57296a65af94a219006aa3c5",
+          "question": "How does the secondary theory say most cpDNA is structured?",
+          "references": [
+            "linear",
+            "linear",
+            "linear"
+          ],
+          "generated_text": " linear",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "572a1c943f37b319004786e4",
+          "question": "What drove increased rental prices in East New York?",
+          "references": [
+            "residents willing to pay higher market rate for housing",
+            "gentrification of older neighbourhoods",
+            "new residents willing to pay higher market rate"
+          ],
+          "generated_text": " income inequality",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "56bebb293aeaaa14008c9305",
+          "question": "In what city's Marriott did the Panthers stay?",
+          "references": [
+            "San Jose",
+            "San Jose",
+            "San Jose"
+          ],
+          "generated_text": " Santa Clara",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "571cd703dd7acb1400e4c183",
+          "question": "What is usual form of oxygen bound compounds?",
+          "references": [
+            "oxides",
+            "oxides",
+            "oxides",
+            "oxides",
+            "oxides"
+          ],
+          "generated_text": " oxides",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "571c8539dd7acb1400e4c0e6",
+          "question": "What previous work did Lavoisier experiments discredit?",
+          "references": [
+            "phlogiston theory",
+            "phlogiston theory of combustion and corrosion",
+            "phlogiston theory of combustion and corrosion",
+            "phlogiston theory of combustion and corrosion",
+            "phlogiston theory"
+          ],
+          "generated_text": " oxygen",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "57264991f1498d1400e8db31",
+          "question": "Where did the residents of Antioch flee to?",
+          "references": [
+            "The city's residents fled to the north",
+            "the north",
+            "north"
+          ],
+          "generated_text": " the north",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "57274a8cf1498d1400e8f5b7",
+          "question": "When was 7 Lincoln Square completed?",
+          "references": [
+            "June 1979",
+            "June 1979",
+            "1979"
+          ],
+          "generated_text": " June 1979",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "57283a392ca10214002da11c",
+          "question": "Which Doctor Who show was the largest simulcast of a TV drama?",
+          "references": [
+            "50th anniversary special",
+            "50th anniversary special",
+            "50th anniversary special"
+          ],
+          "generated_text": " Doctor Who",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "57269656708984140094cafe",
+          "question": "What is the estimated cost of the V&A branded gallery?",
+          "references": [
+            "£76 million",
+            "£76 million",
+            "£76 million"
+          ],
+          "generated_text": " £76 million",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "572680ac708984140094c83e",
+          "question": "In what year was the Victoria and Albert Museum founded?",
+          "references": [
+            "1852",
+            "1852",
+            "1852",
+            "1852"
+          ],
+          "generated_text": " 1852",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "5729789b6aef051400154f6e",
+          "question": "How large are the outer PD ring's filaments?",
+          "references": [
+            "about 5 nanometers across",
+            "about 5 nanometers across",
+            "5 nanometers across"
+          ],
+          "generated_text": " 5 nanometers",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 0.0,
+          "f1": 0.8
+        },
+        {
+          "id": "572749d7dd62a815002e9a90",
+          "question": "The Roots miniseries was based on a novel by what author?",
+          "references": [
+            "Alex Haley",
+            "Alex Haley",
+            "Alex Haley"
+          ],
+          "generated_text": " Aaron Spelling",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "57287c142ca10214002da3d2",
+          "question": "What did Kublai do to prevent famines?",
+          "references": [
+            "granaries were ordered built throughout the empire",
+            "granaries were ordered built throughout the empire",
+            "granaries were ordered built"
+          ],
+          "generated_text": " improve the lunisolar calendar",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "5726c80c5951b619008f7dea",
+          "question": "Some of the museum's collection of Korean boxes are inlaid with what objects?",
+          "references": [
+            "mother-of-pearl",
+            "mother-of-pearl",
+            "mother-of-pearl"
+          ],
+          "generated_text": " mother-of-pearl",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "5726a5525951b619008f78df",
+          "question": "Which directive mentioned was created in 1994?",
+          "references": [
+            "Works Council Directive",
+            "the 1994 Works Council Directive",
+            "Works Council Directive"
+          ],
+          "generated_text": " the 1994 Works Council Directive",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "572867d72ca10214002da2ff",
+          "question": "Where did Korea border Kublai's territory?",
+          "references": [
+            "northeast",
+            "northeast",
+            "the northeast"
+          ],
+          "generated_text": " the south",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "5726da89dd62a815002e92b6",
+          "question": "What types of responsibilities might a pharmacy technician have?",
+          "references": [
+            "manage the pharmacy department and specialised areas in pharmacy practice",
+            "manage the pharmacy department and specialised areas",
+            "manage the pharmacy department"
+          ],
+          "generated_text": " supervision",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "572fda6fb2c2fd140056850e",
+          "question": "What set is a seat added to after being allocated?",
+          "references": [
+            "constituency seats",
+            "constituency",
+            "second"
+          ],
+          "generated_text": " constituency seats",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "56beaf5e3aeaaa14008c9200",
+          "question": "What halftime performer previously headlined Super Bowl XLVIII?",
+          "references": [
+            "Bruno Mars",
+            "Bruno Mars",
+            "Mars"
+          ],
+          "generated_text": " Beyoncé",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "5730d77ef6cb411900e244dd",
+          "question": "How to Baptized Members become Professing Members?",
+          "references": [
+            "confirmation and sometimes the profession of faith",
+            "through confirmation and sometimes the profession of faith.",
+            "confirmation"
+          ],
+          "generated_text": " transfer from another Christian denomination",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "571ccc00dd7acb1400e4c15c",
+          "question": "In how many places is oxygen stored in its cycle?",
+          "references": [
+            "three",
+            "three",
+            "three",
+            "three main reservoirs",
+            "three"
+          ],
+          "generated_text": "",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "57269698dd62a815002e8a6c",
+          "question": "How many universities does Newcastle have?",
+          "references": [
+            "two",
+            "two",
+            "two"
+          ],
+          "generated_text": " two",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "5729fd111d046914007796a5",
+          "question": "Plants lack what kind of immune cells?",
+          "references": [
+            "phagocytic cells",
+            "phagocytic",
+            "phagocytic cells"
+          ],
+          "generated_text": " systemic chemical signals",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "56e0ef90231d4119001ac46a",
+          "question": "How old was Tesla when he became a citizen of the US?",
+          "references": [
+            "35",
+            "35",
+            "35"
+          ],
+          "generated_text": " 35",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "573010fab2c2fd14005687da",
+          "question": "Where did a bloody civil war break out?",
+          "references": [
+            "Algeria",
+            "Algeria",
+            "Algeria"
+          ],
+          "generated_text": " Saudi Arabia",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "572fb42904bcaa1900d76c15",
+          "question": "Who is elected to serve as the Presiding Officer at the beginning of each parliamentary session?",
+          "references": [
+            "one MSP",
+            "MSP",
+            "MSP"
+          ],
+          "generated_text": " MSPs",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "572764855951b619008f8953",
+          "question": "Between what times does Good Morning America air on ABC?",
+          "references": [
+            "7:00 to 9:00 a.m. weekdays",
+            "7:00 to 9:00 a.m",
+            "7:00 to 9:00 a.m."
+          ],
+          "generated_text": " 12:00 p.m.",
+          "ended_with_eos": true,
+          "format_ok": true,
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "5726509bdd62a815002e815b",
+          "question": "What did Shrewsbury note about the plague?",
+          "references": [
+            "rates of mortality in rural areas during the 14th-century pandemic were inconsistent with the modern bubonic plague",
+            "the reported rates of mortality in rural areas during the 14th-century pandemic were inconsistent with the modern bubonic plague",
+            "reported rates of mortality in rural areas during the 14th-century pandemic were inconsistent with the modern bubonic plague"
+          ],
+          "generated_text": " inconsistencies",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "56e7796637bdd419002c3ffe",
+          "question": "What is the longest time that a teaching certificate is good for?",
+          "references": [
+            "ten years",
+            "ten years",
+            "ten years"
+          ],
+          "generated_text": " ten years",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "573062662461fd1900a9cdfa",
+          "question": "imperialism often divides countries by using which technique?",
+          "references": [
+            "othering",
+            "othering",
+            "othering",
+            "othering",
+            "othering"
+          ],
+          "generated_text": " military force",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "5727678e5951b619008f8974",
+          "question": "What programs are broadcast from the Times Square Studios for ABC?",
+          "references": [
+            "Good Morning America and Nightline",
+            "Good Morning America and Nightline",
+            "Good Morning America and Nightline"
+          ],
+          "generated_text": " Good Morning America",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 0.0,
+          "f1": 0.75
+        },
+        {
+          "id": "57293ca73f37b3190047815f",
+          "question": "What rules does the IPCC have to follow?",
+          "references": [
+            "the Financial Regulations and Rules of the WMO",
+            "Financial Regulations and Rules of the WMO",
+            "Financial Regulations and Rules of the WMO"
+          ],
+          "generated_text": " the Financial Regulations and Rules of the WMO",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "57293d116aef051400154bc8",
+          "question": "What does the IPCC not do?",
+          "references": [
+            "does not carry out research nor does it monitor climate related data",
+            "research",
+            "carry out research nor does it monitor climate related data"
+          ],
+          "generated_text": " monitor climate related data",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 0.0,
+          "f1": 0.5714285714285714
+        },
+        {
+          "id": "56f867e3a6d7ea1400e175da",
+          "question": "What work of Luther's is seen as a clear religious teaching?",
+          "references": [
+            "Small Catechism",
+            "Small Catechism",
+            "The Small Catechism"
+          ],
+          "generated_text": " Small Catechism",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "56f86966aef2371900626054",
+          "question": "What work is useful for pastors?",
+          "references": [
+            "Larger Catechism",
+            "Larger Catechism",
+            "Larger Catechism"
+          ],
+          "generated_text": " teaching their children",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "56f8a6969e9bad19000a025f",
+          "question": "What should a Christian follow in his life?",
+          "references": [
+            "Ten Commandments",
+            "Ten Commandments",
+            "his or her vocations on a daily basis"
+          ],
+          "generated_text": " the natural law",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "572fc78d04bcaa1900d76d0a",
+          "question": "What type of committee is set down under the SP's standing orders?",
+          "references": [
+            "Mandatory",
+            "Mandatory",
+            "Mandatory Committees"
+          ],
+          "generated_text": " Mandatory Committees",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "572970c11d04691400779467",
+          "question": "When was the prime number theorem proven?",
+          "references": [
+            "at the end of the 19th century",
+            "end of the 19th century",
+            "end of the 19th century",
+            "end of the 19th century",
+            "end of the 19th century"
+          ],
+          "generated_text": " at the end of the 19th century",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "56e1f10ee3433e1400423223",
+          "question": "Though unkown, what are the most commonly ascribed attributes of L in relation to P",
+          "references": [
+            "strictly contained in P or equal to P",
+            "contained in P or equal to P.",
+            "strictly contained in P or equal to P"
+          ],
+          "generated_text": " NL",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "57268220f1498d1400e8e218",
+          "question": "Why is it important to precisely date rocks within the stratigraphic section? ",
+          "references": [
+            "provide better absolute bounds on the timing and rates of deposition",
+            "gain information about past climate",
+            "provide better absolute bounds on the timing and rates of deposition"
+          ],
+          "generated_text": " to provide better absolute bounds on the timing and rates of deposition",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 0.0,
+          "f1": 0.9523809523809523
+        },
+        {
+          "id": "5728f2e26aef051400154897",
+          "question": "What is the term for a hyperactive immune system that attacks normal tissues?",
+          "references": [
+            "autoimmunity",
+            "autoimmunity",
+            "autoimmunity"
+          ],
+          "generated_text": " autoimmune diseases",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "5726caaaf1498d1400e8eb5c",
+          "question": "What was the first international event broadcast by ABC?",
+          "references": [
+            "coronation of Queen Elizabeth II",
+            "the coronation of Queen Elizabeth II",
+            "the coronation of Queen Elizabeth II"
+          ],
+          "generated_text": " coronation",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 0.0,
+          "f1": 0.3333333333333333
+        },
+        {
+          "id": "56be5333acb8001400a5030b",
+          "question": "What was the average cost for a 30 second commercial during Super Bowl 50?",
+          "references": [
+            "$5 million",
+            "$5 million",
+            "$5 million"
+          ],
+          "generated_text": " $5 million",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "571156152419e3140095559b",
+          "question": "How was the efficiency of a steam engine typically evaluated?",
+          "references": [
+            "duty",
+            "duty"
+          ],
+          "generated_text": "",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "57267b755951b619008f7433",
+          "question": "What company owns the American Broadcasting Company?",
+          "references": [
+            "The Walt Disney Company",
+            "Disney–ABC Television Group",
+            "Disney–ABC Television Group"
+          ],
+          "generated_text": " Disney",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 0.0,
+          "f1": 0.5
+        },
+        {
+          "id": "5726cc11dd62a815002e9088",
+          "question": "The V&A library's collection of illuminated manuscripts are dated to which centuries?",
+          "references": [
+            "from the 12th to 16th",
+            "12th to 16th",
+            "12th to 16th"
+          ],
+          "generated_text": " 12th to 16th centuries",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 0.0,
+          "f1": 0.8571428571428571
+        },
+        {
+          "id": "5728fd3c3f37b31900477f2f",
+          "question": "What should the punishment rely on instead in a just society?",
+          "references": [
+            "moral reasons to follow this law",
+            "whether it would do more harm than good",
+            "whether it would do more harm than good",
+            "whether it would do more harm than good",
+            "whether it would do more harm than good"
+          ],
+          "generated_text": " incapacitation",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "56dde27d9a695914005b9652",
+          "question": "What part of France were the Normans located?",
+          "references": [
+            "north",
+            "the north",
+            "north"
+          ],
+          "generated_text": " the north",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "5733a5f54776f41900660f46",
+          "question": "Who was Frédéric Chopin?",
+          "references": [
+            "Famous musicians",
+            "musicians",
+            "Famous musicians"
+          ],
+          "generated_text": " Maria Skłodowska-Curie",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "572800b03acd2414000df1f4",
+          "question": "What is the name of a Time Lord that Doctor Who has fought?",
+          "references": [
+            "The Master",
+            "The Master",
+            "The Master"
+          ],
+          "generated_text": " The Master",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "5726516a708984140094c224",
+          "question": "Why are researchers struggling to identify the history of the plague?",
+          "references": [
+            "the lack of reliable statistics from this period",
+            "the lack of reliable statistics",
+            "lack of reliable statistics"
+          ],
+          "generated_text": " lack of reliable statistics",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "5710e9f8a58dae1900cd6b34",
+          "question": "When was the colony destroyed?",
+          "references": [
+            "1565",
+            "1565",
+            "1565"
+          ],
+          "generated_text": " September 1565",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 0.0,
+          "f1": 0.6666666666666666
+        },
+        {
+          "id": "572879574b864d1900164a14",
+          "question": "What type of musical instruments did the Yuan bring to China?",
+          "references": [
+            "Western",
+            "Western",
+            "Western"
+          ],
+          "generated_text": " musical instruments",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "57274ca8dd62a815002e9aa4",
+          "question": "Along with trusts, what other non-profits are allowed to run schools in India?",
+          "references": [
+            "societies",
+            "societies",
+            "societies"
+          ],
+          "generated_text": " non-profit trusts",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "56e10d2dcd28a01900c674db",
+          "question": "When did Tesla make these claims?",
+          "references": [
+            "1935",
+            "In 1935",
+            "1935"
+          ],
+          "generated_text": " 1935",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "5730b8ca8ab72b1400f9c705",
+          "question": "When was Isiah Bowman appointed to President Wilson's Inquiry?",
+          "references": [
+            "1917",
+            "1917",
+            "1917",
+            "1917",
+            "1917"
+          ],
+          "generated_text": " 1917",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "57339eb9d058e614000b5efa",
+          "question": "What does the Museum of the Polish Army portray the history of?",
+          "references": [
+            "arms",
+            "history of arms",
+            "arms"
+          ],
+          "generated_text": " the history of arms",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "570d391fb3d812140066d576",
+          "question": "Of what mountain system are the Victorian Alps a part?",
+          "references": [
+            "Great Dividing Range",
+            "the Great Dividing Range",
+            "Great Dividing Range"
+          ],
+          "generated_text": " Great Dividing Range",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "572a13841d0469140077973b",
+          "question": "What have studies on income inequality sometimes found evidence confirming?",
+          "references": [
+            "Kuznets curve hypothesis",
+            "Kuznets curve hypothesis",
+            "Kuznets curve hypothesis"
+          ],
+          "generated_text": " the Kuznets curve",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 0.0,
+          "f1": 0.8
+        },
+        {
+          "id": "573093598ab72b1400f9c5ae",
+          "question": "When imperialism impacts social norms of a state, what is it called?",
+          "references": [
+            "Cultural imperialism",
+            "Cultural imperialism",
+            "Cultural imperialism",
+            "Cultural imperialism",
+            "Cultural imperialism"
+          ],
+          "generated_text": " Cultural imperialism",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "5729f4273f37b319004785fd",
+          "question": "What can significantly contribute to the continuing inequality in a society over time?",
+          "references": [
+            "wealth condensation",
+            "wealth condensation",
+            "wealth condensation"
+          ],
+          "generated_text": " greater return of capital",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "5710f4b8b654c5140001fa49",
+          "question": "In what year was the agreement to allow the Saarland settlement reached?",
+          "references": [
+            "1604",
+            "1604",
+            "1604"
+          ],
+          "generated_text": " 1604",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "57274e975951b619008f87fb",
+          "question": "Many construction companies are now placing more emphasis on what?",
+          "references": [
+            "establishing relationships with other necessary participants through the design-build process",
+            "establishing relationships with other necessary participants",
+            "establishing relationships with other necessary participants"
+          ],
+          "generated_text": " establishing relationships with other necessary participants",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "57264228ec44d21400f3dcf6",
+          "question": "Who founded Telnet ",
+          "references": [
+            "Larry Roberts",
+            "ARPA IPTO director Larry Roberts",
+            "Larry Roberts"
+          ],
+          "generated_text": " Larry Roberts",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 1.0,
+          "f1": 1.0
+        }
+      ]
+    },
+    "assignment5_rl": {
+      "format_matches": 55,
+      "format_rate": 0.859375,
+      "exact_match": 0.34375,
+      "token_f1": 0.5192508112497337,
+      "eos_rate": 0.90625,
+      "predictions": [
+        {
+          "id": "57296a65af94a219006aa3c5",
+          "question": "How does the secondary theory say most cpDNA is structured?",
+          "references": [
+            "linear",
+            "linear",
+            "linear"
+          ],
+          "generated_text": " linear and replicates through homologous recombination.",
+          "ended_with_eos": true,
+          "format_ok": true,
+          "exact_match": 0.0,
+          "f1": 0.2857142857142857
+        },
+        {
+          "id": "572a1c943f37b319004786e4",
+          "question": "What drove increased rental prices in East New York?",
+          "references": [
+            "residents willing to pay higher market rate for housing",
+            "gentrification of older neighbourhoods",
+            "new residents willing to pay higher market rate"
+          ],
+          "generated_text": " income inequality.",
+          "ended_with_eos": true,
+          "format_ok": true,
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "56bebb293aeaaa14008c9305",
+          "question": "In what city's Marriott did the Panthers stay?",
+          "references": [
+            "San Jose",
+            "San Jose",
+            "San Jose"
+          ],
+          "generated_text": " Santa Clara.",
+          "ended_with_eos": true,
+          "format_ok": true,
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "571cd703dd7acb1400e4c183",
+          "question": "What is usual form of oxygen bound compounds?",
+          "references": [
+            "oxides",
+            "oxides",
+            "oxides",
+            "oxides",
+            "oxides"
+          ],
+          "generated_text": " oxides of the transition metals.",
+          "ended_with_eos": true,
+          "format_ok": true,
+          "exact_match": 0.0,
+          "f1": 0.4
+        },
+        {
+          "id": "571c8539dd7acb1400e4c0e6",
+          "question": "What previous work did Lavoisier experiments discredit?",
+          "references": [
+            "phlogiston theory",
+            "phlogiston theory of combustion and corrosion",
+            "phlogiston theory of combustion and corrosion",
+            "phlogiston theory of combustion and corrosion",
+            "phlogiston theory"
+          ],
+          "generated_text": " oxygen therapy and life support systems in aircraft, submarines, spaceflight and diving.",
+          "ended_with_eos": true,
+          "format_ok": true,
+          "exact_match": 0.0,
+          "f1": 0.1111111111111111
+        },
+        {
+          "id": "57264991f1498d1400e8db31",
+          "question": "Where did the residents of Antioch flee to?",
+          "references": [
+            "The city's residents fled to the north",
+            "the north",
+            "north"
+          ],
+          "generated_text": " the north.",
+          "ended_with_eos": true,
+          "format_ok": true,
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "57274a8cf1498d1400e8f5b7",
+          "question": "When was 7 Lincoln Square completed?",
+          "references": [
+            "June 1979",
+            "June 1979",
+            "1979"
+          ],
+          "generated_text": " June 1979.",
+          "ended_with_eos": true,
+          "format_ok": true,
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "57283a392ca10214002da11c",
+          "question": "Which Doctor Who show was the largest simulcast of a TV drama?",
+          "references": [
+            "50th anniversary special",
+            "50th anniversary special",
+            "50th anniversary special"
+          ],
+          "generated_text": " The Peabody Awards.",
+          "ended_with_eos": true,
+          "format_ok": true,
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "57269656708984140094cafe",
+          "question": "What is the estimated cost of the V&A branded gallery?",
+          "references": [
+            "£76 million",
+            "£76 million",
+            "£76 million"
+          ],
+          "generated_text": " £76 million",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "572680ac708984140094c83e",
+          "question": "In what year was the Victoria and Albert Museum founded?",
+          "references": [
+            "1852",
+            "1852",
+            "1852",
+            "1852"
+          ],
+          "generated_text": " 1852.",
+          "ended_with_eos": true,
+          "format_ok": true,
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "5729789b6aef051400154f6e",
+          "question": "How large are the outer PD ring's filaments?",
+          "references": [
+            "about 5 nanometers across",
+            "about 5 nanometers across",
+            "5 nanometers across"
+          ],
+          "generated_text": " 5 nanometers across.",
+          "ended_with_eos": true,
+          "format_ok": true,
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "572749d7dd62a815002e9a90",
+          "question": "The Roots miniseries was based on a novel by what author?",
+          "references": [
+            "Alex Haley",
+            "Alex Haley",
+            "Alex Haley"
+          ],
+          "generated_text": " Aaron Spelling.",
+          "ended_with_eos": true,
+          "format_ok": true,
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "57287c142ca10214002da3d2",
+          "question": "What did Kublai do to prevent famines?",
+          "references": [
+            "granaries were ordered built throughout the empire",
+            "granaries were ordered built throughout the empire",
+            "granaries were ordered built"
+          ],
+          "generated_text": " rebuilt palace grounds that included artificial lakes, hills and mountains, and parks.",
+          "ended_with_eos": true,
+          "format_ok": true,
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "5726c80c5951b619008f7dea",
+          "question": "Some of the museum's collection of Korean boxes are inlaid with what objects?",
+          "references": [
+            "mother-of-pearl",
+            "mother-of-pearl",
+            "mother-of-pearl"
+          ],
+          "generated_text": " mother-of-pearl made between 500 AD and 2000.",
+          "ended_with_eos": true,
+          "format_ok": true,
+          "exact_match": 0.0,
+          "f1": 0.25
+        },
+        {
+          "id": "5726a5525951b619008f78df",
+          "question": "Which directive mentioned was created in 1994?",
+          "references": [
+            "Works Council Directive",
+            "the 1994 Works Council Directive",
+            "Works Council Directive"
+          ],
+          "generated_text": " Parental Leave Directive.",
+          "ended_with_eos": true,
+          "format_ok": true,
+          "exact_match": 0.0,
+          "f1": 0.3333333333333333
+        },
+        {
+          "id": "572867d72ca10214002da2ff",
+          "question": "Where did Korea border Kublai's territory?",
+          "references": [
+            "northeast",
+            "northeast",
+            "the northeast"
+          ],
+          "generated_text": " the north.",
+          "ended_with_eos": true,
+          "format_ok": true,
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "5726da89dd62a815002e92b6",
+          "question": "What types of responsibilities might a pharmacy technician have?",
+          "references": [
+            "manage the pharmacy department and specialised areas in pharmacy practice",
+            "manage the pharmacy department and specialised areas",
+            "manage the pharmacy department"
+          ],
+          "generated_text": " supervision and management of the pharmacy department and specialised areas in pharmacy practice allowing pharmacists the time to specialise in their",
+          "ended_with_eos": false,
+          "format_ok": false,
+          "exact_match": 0.0,
+          "f1": 0.5714285714285714
+        },
+        {
+          "id": "572fda6fb2c2fd140056850e",
+          "question": "What set is a seat added to after being allocated?",
+          "references": [
+            "constituency seats",
+            "constituency",
+            "second"
+          ],
+          "generated_text": " constituency seats.",
+          "ended_with_eos": true,
+          "format_ok": true,
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "56beaf5e3aeaaa14008c9200",
+          "question": "What halftime performer previously headlined Super Bowl XLVIII?",
+          "references": [
+            "Bruno Mars",
+            "Bruno Mars",
+            "Mars"
+          ],
+          "generated_text": " Beyoncé and Bruno Mars",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 0.0,
+          "f1": 0.6666666666666666
+        },
+        {
+          "id": "5730d77ef6cb411900e244dd",
+          "question": "How to Baptized Members become Professing Members?",
+          "references": [
+            "confirmation and sometimes the profession of faith",
+            "through confirmation and sometimes the profession of faith.",
+            "confirmation"
+          ],
+          "generated_text": " through confirmation and sometimes the profession of faith. Individuals who were not previously baptized are baptized as part of their profession of faith",
+          "ended_with_eos": false,
+          "format_ok": false,
+          "exact_match": 0.0,
+          "f1": 0.4827586206896552
+        },
+        {
+          "id": "571ccc00dd7acb1400e4c15c",
+          "question": "In how many places is oxygen stored in its cycle?",
+          "references": [
+            "three",
+            "three",
+            "three",
+            "three main reservoirs",
+            "three"
+          ],
+          "generated_text": " in the biosphere.",
+          "ended_with_eos": true,
+          "format_ok": true,
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "57269698dd62a815002e8a6c",
+          "question": "How many universities does Newcastle have?",
+          "references": [
+            "two",
+            "two",
+            "two"
+          ],
+          "generated_text": " Newcastle University.",
+          "ended_with_eos": true,
+          "format_ok": true,
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "5729fd111d046914007796a5",
+          "question": "Plants lack what kind of immune cells?",
+          "references": [
+            "phagocytic cells",
+            "phagocytic",
+            "phagocytic cells"
+          ],
+          "generated_text": " systemic chemical signals that are sent through a plant. Individual plant cells respond to molecules associated with pathogens known as Pathogen-",
+          "ended_with_eos": false,
+          "format_ok": false,
+          "exact_match": 0.0,
+          "f1": 0.09090909090909091
+        },
+        {
+          "id": "56e0ef90231d4119001ac46a",
+          "question": "How old was Tesla when he became a citizen of the US?",
+          "references": [
+            "35",
+            "35",
+            "35"
+          ],
+          "generated_text": " 35.",
+          "ended_with_eos": true,
+          "format_ok": true,
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "573010fab2c2fd14005687da",
+          "question": "Where did a bloody civil war break out?",
+          "references": [
+            "Algeria",
+            "Algeria",
+            "Algeria"
+          ],
+          "generated_text": " in Algeria.",
+          "ended_with_eos": true,
+          "format_ok": true,
+          "exact_match": 0.0,
+          "f1": 0.6666666666666666
+        },
+        {
+          "id": "572fb42904bcaa1900d76c15",
+          "question": "Who is elected to serve as the Presiding Officer at the beginning of each parliamentary session?",
+          "references": [
+            "one MSP",
+            "MSP",
+            "MSP"
+          ],
+          "generated_text": " MSPs.",
+          "ended_with_eos": true,
+          "format_ok": true,
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "572764855951b619008f8953",
+          "question": "Between what times does Good Morning America air on ABC?",
+          "references": [
+            "7:00 to 9:00 a.m. weekdays",
+            "7:00 to 9:00 a.m",
+            "7:00 to 9:00 a.m."
+          ],
+          "generated_text": " 12:00 p.m.",
+          "ended_with_eos": true,
+          "format_ok": true,
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "5726509bdd62a815002e815b",
+          "question": "What did Shrewsbury note about the plague?",
+          "references": [
+            "rates of mortality in rural areas during the 14th-century pandemic were inconsistent with the modern bubonic plague",
+            "the reported rates of mortality in rural areas during the 14th-century pandemic were inconsistent with the modern bubonic plague",
+            "reported rates of mortality in rural areas during the 14th-century pandemic were inconsistent with the modern bubonic plague"
+          ],
+          "generated_text": " inconsistencies with the modern bubonic plague.",
+          "ended_with_eos": true,
+          "format_ok": true,
+          "exact_match": 0.0,
+          "f1": 0.4
+        },
+        {
+          "id": "56e7796637bdd419002c3ffe",
+          "question": "What is the longest time that a teaching certificate is good for?",
+          "references": [
+            "ten years",
+            "ten years",
+            "ten years"
+          ],
+          "generated_text": " ten years",
+          "ended_with_eos": true,
+          "format_ok": false,
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "573062662461fd1900a9cdfa",
+          "question": "imperialism often divides countries by using which technique?",
+          "references": [
+            "othering",
+            "othering",
+            "othering",
+            "othering",
+            "othering"
+          ],
+          "generated_text": " diplomatic or military force.",
+          "ended_with_eos": true,
+          "format_ok": true,
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "5727678e5951b619008f8974",
+          "question": "What programs are broadcast from the Times Square Studios for ABC?",
+          "references": [
+            "Good Morning America and Nightline",
+            "Good Morning America and Nightline",
+            "Good Morning America and Nightline"
+          ],
+          "generated_text": " Good Morning America and Nightline.",
+          "ended_with_eos": true,
+          "format_ok": true,
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "57293ca73f37b3190047815f",
+          "question": "What rules does the IPCC have to follow?",
+          "references": [
+            "the Financial Regulations and Rules of the WMO",
+            "Financial Regulations and Rules of the WMO",
+            "Financial Regulations and Rules of the WMO"
+          ],
+          "generated_text": " the Financial Regulations and Rules of the WMO.",
+          "ended_with_eos": true,
+          "format_ok": true,
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "57293d116aef051400154bc8",
+          "question": "What does the IPCC not do?",
+          "references": [
+            "does not carry out research nor does it monitor climate related data",
+            "research",
+            "carry out research nor does it monitor climate related data"
+          ],
+          "generated_text": " monitor climate related data.",
+          "ended_with_eos": true,
+          "format_ok": true,
+          "exact_match": 0.0,
+          "f1": 0.5714285714285714
+        },
+        {
+          "id": "56f867e3a6d7ea1400e175da",
+          "question": "What work of Luther's is seen as a clear religious teaching?",
+          "references": [
+            "Small Catechism",
+            "Small Catechism",
+            "The Small Catechism"
+          ],
+          "generated_text": " the Bondage of the Will and the Catechism.",
+          "ended_with_eos": true,
+          "format_ok": true,
+          "exact_match": 0.0,
+          "f1": 0.2857142857142857
+        },
+        {
+          "id": "56f86966aef2371900626054",
+          "question": "What work is useful for pastors?",
+          "references": [
+            "Larger Catechism",
+            "Larger Catechism",
+            "Larger Catechism"
+          ],
+          "generated_text": " teaching their children.",
+          "ended_with_eos": true,
+          "format_ok": true,
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "56f8a6969e9bad19000a025f",
+          "question": "What should a Christian follow in his life?",
+          "references": [
+            "Ten Commandments",
+            "Ten Commandments",
+            "his or her vocations on a daily basis"
+          ],
+          "generated_text": " the natural law.",
+          "ended_with_eos": true,
+          "format_ok": true,
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "572fc78d04bcaa1900d76d0a",
+          "question": "What type of committee is set down under the SP's standing orders?",
+          "references": [
+            "Mandatory",
+            "Mandatory",
+            "Mandatory Committees"
+          ],
+          "generated_text": " Mandatory Committees.",
+          "ended_with_eos": true,
+          "format_ok": true,
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "572970c11d04691400779467",
+          "question": "When was the prime number theorem proven?",
+          "references": [
+            "at the end of the 19th century",
+            "end of the 19th century",
+            "end of the 19th century",
+            "end of the 19th century",
+            "end of the 19th century"
+          ],
+          "generated_text": " at the end of the 19th century.",
+          "ended_with_eos": true,
+          "format_ok": true,
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "56e1f10ee3433e1400423223",
+          "question": "Though unkown, what are the most commonly ascribed attributes of L in relation to P",
+          "references": [
+            "strictly contained in P or equal to P",
+            "contained in P or equal to P.",
+            "strictly contained in P or equal to P"
+          ],
+          "generated_text": " NL.",
+          "ended_with_eos": true,
+          "format_ok": true,
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "57268220f1498d1400e8e218",
+          "question": "Why is it important to precisely date rocks within the stratigraphic section? ",
+          "references": [
+            "provide better absolute bounds on the timing and rates of deposition",
+            "gain information about past climate",
+            "provide better absolute bounds on the timing and rates of deposition"
+          ],
+          "generated_text": " to provide better absolute bounds on the timing and rates of deposition.",
+          "ended_with_eos": true,
+          "format_ok": true,
+          "exact_match": 0.0,
+          "f1": 0.9523809523809523
+        },
+        {
+          "id": "5728f2e26aef051400154897",
+          "question": "What is the term for a hyperactive immune system that attacks normal tissues?",
+          "references": [
+            "autoimmunity",
+            "autoimmunity",
+            "autoimmunity"
+          ],
+          "generated_text": " Hashimoto's thyroiditis.",
+          "ended_with_eos": true,
+          "format_ok": true,
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "5726caaaf1498d1400e8eb5c",
+          "question": "What was the first international event broadcast by ABC?",
+          "references": [
+            "coronation of Queen Elizabeth II",
+            "the coronation of Queen Elizabeth II",
+            "the coronation of Queen Elizabeth II"
+          ],
+          "generated_text": " coronation of Queen Elizabeth II in June 1953.",
+          "ended_with_eos": true,
+          "format_ok": true,
+          "exact_match": 0.0,
+          "f1": 0.7692307692307693
+        },
+        {
+          "id": "56be5333acb8001400a5030b",
+          "question": "What was the average cost for a 30 second commercial during Super Bowl 50?",
+          "references": [
+            "$5 million",
+            "$5 million",
+            "$5 million"
+          ],
+          "generated_text": " $5 million.",
+          "ended_with_eos": true,
+          "format_ok": true,
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "571156152419e3140095559b",
+          "question": "How was the efficiency of a steam engine typically evaluated?",
+          "references": [
+            "duty",
+            "duty"
+          ],
+          "generated_text": " duty.",
+          "ended_with_eos": true,
+          "format_ok": true,
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "57267b755951b619008f7433",
+          "question": "What company owns the American Broadcasting Company?",
+          "references": [
+            "The Walt Disney Company",
+            "Disney–ABC Television Group",
+            "Disney–ABC Television Group"
+          ],
+          "generated_text": " Disney.",
+          "ended_with_eos": true,
+          "format_ok": true,
+          "exact_match": 0.0,
+          "f1": 0.5
+        },
+        {
+          "id": "5726cc11dd62a815002e9088",
+          "question": "The V&A library's collection of illuminated manuscripts are dated to which centuries?",
+          "references": [
+            "from the 12th to 16th",
+            "12th to 16th",
+            "12th to 16th"
+          ],
+          "generated_text": " 12th to 16th centuries.",
+          "ended_with_eos": true,
+          "format_ok": true,
+          "exact_match": 0.0,
+          "f1": 0.8571428571428571
+        },
+        {
+          "id": "5728fd3c3f37b31900477f2f",
+          "question": "What should the punishment rely on instead in a just society?",
+          "references": [
+            "moral reasons to follow this law",
+            "whether it would do more harm than good",
+            "whether it would do more harm than good",
+            "whether it would do more harm than good",
+            "whether it would do more harm than good"
+          ],
+          "generated_text": " incapacitation and deterrence.",
+          "ended_with_eos": true,
+          "format_ok": true,
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "56dde27d9a695914005b9652",
+          "question": "What part of France were the Normans located?",
+          "references": [
+            "north",
+            "the north",
+            "north"
+          ],
+          "generated_text": " the north of France.",
+          "ended_with_eos": true,
+          "format_ok": true,
+          "exact_match": 0.0,
+          "f1": 0.5
+        },
+        {
+          "id": "5733a5f54776f41900660f46",
+          "question": "Who was Frédéric Chopin?",
+          "references": [
+            "Famous musicians",
+            "musicians",
+            "Famous musicians"
+          ],
+          "generated_text": " Casimir Pulaski.",
+          "ended_with_eos": true,
+          "format_ok": true,
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "572800b03acd2414000df1f4",
+          "question": "What is the name of a Time Lord that Doctor Who has fought?",
+          "references": [
+            "The Master",
+            "The Master",
+            "The Master"
+          ],
+          "generated_text": " The Master Plan.",
+          "ended_with_eos": true,
+          "format_ok": true,
+          "exact_match": 0.0,
+          "f1": 0.6666666666666666
+        },
+        {
+          "id": "5726516a708984140094c224",
+          "question": "Why are researchers struggling to identify the history of the plague?",
+          "references": [
+            "the lack of reliable statistics from this period",
+            "the lack of reliable statistics",
+            "lack of reliable statistics"
+          ],
+          "generated_text": " lack of reliable statistics from this period. Most work has been done on the spread of the plague in England, and even",
+          "ended_with_eos": false,
+          "format_ok": false,
+          "exact_match": 0.0,
+          "f1": 0.5185185185185185
+        },
+        {
+          "id": "5710e9f8a58dae1900cd6b34",
+          "question": "When was the colony destroyed?",
+          "references": [
+            "1565",
+            "1565",
+            "1565"
+          ],
+          "generated_text": " September 1565.",
+          "ended_with_eos": true,
+          "format_ok": true,
+          "exact_match": 0.0,
+          "f1": 0.6666666666666666
+        },
+        {
+          "id": "572879574b864d1900164a14",
+          "question": "What type of musical instruments did the Yuan bring to China?",
+          "references": [
+            "Western",
+            "Western",
+            "Western"
+          ],
+          "generated_text": " musical instruments.",
+          "ended_with_eos": true,
+          "format_ok": true,
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "57274ca8dd62a815002e9aa4",
+          "question": "Along with trusts, what other non-profits are allowed to run schools in India?",
+          "references": [
+            "societies",
+            "societies",
+            "societies"
+          ],
+          "generated_text": " non-profit trusts and societies.",
+          "ended_with_eos": true,
+          "format_ok": true,
+          "exact_match": 0.0,
+          "f1": 0.4
+        },
+        {
+          "id": "56e10d2dcd28a01900c674db",
+          "question": "When did Tesla make these claims?",
+          "references": [
+            "1935",
+            "In 1935",
+            "1935"
+          ],
+          "generated_text": " 1935.",
+          "ended_with_eos": true,
+          "format_ok": true,
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "5730b8ca8ab72b1400f9c705",
+          "question": "When was Isiah Bowman appointed to President Wilson's Inquiry?",
+          "references": [
+            "1917",
+            "1917",
+            "1917",
+            "1917",
+            "1917"
+          ],
+          "generated_text": " 1917.",
+          "ended_with_eos": true,
+          "format_ok": true,
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "57339eb9d058e614000b5efa",
+          "question": "What does the Museum of the Polish Army portray the history of?",
+          "references": [
+            "arms",
+            "history of arms",
+            "arms"
+          ],
+          "generated_text": " the history of arms.",
+          "ended_with_eos": true,
+          "format_ok": true,
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "570d391fb3d812140066d576",
+          "question": "Of what mountain system are the Victorian Alps a part?",
+          "references": [
+            "Great Dividing Range",
+            "the Great Dividing Range",
+            "Great Dividing Range"
+          ],
+          "generated_text": " Great Dividing Range mountain system extending east-west through the centre of Victoria. Average temperatures are less than 9 °",
+          "ended_with_eos": false,
+          "format_ok": false,
+          "exact_match": 0.0,
+          "f1": 0.2857142857142857
+        },
+        {
+          "id": "572a13841d0469140077973b",
+          "question": "What have studies on income inequality sometimes found evidence confirming?",
+          "references": [
+            "Kuznets curve hypothesis",
+            "Kuznets curve hypothesis",
+            "Kuznets curve hypothesis"
+          ],
+          "generated_text": " the Kuznets curve hypothesis.",
+          "ended_with_eos": true,
+          "format_ok": true,
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "573093598ab72b1400f9c5ae",
+          "question": "When imperialism impacts social norms of a state, what is it called?",
+          "references": [
+            "Cultural imperialism",
+            "Cultural imperialism",
+            "Cultural imperialism",
+            "Cultural imperialism",
+            "Cultural imperialism"
+          ],
+          "generated_text": " Cultural imperialism.",
+          "ended_with_eos": true,
+          "format_ok": true,
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "5729f4273f37b319004785fd",
+          "question": "What can significantly contribute to the continuing inequality in a society over time?",
+          "references": [
+            "wealth condensation",
+            "wealth condensation",
+            "wealth condensation"
+          ],
+          "generated_text": " greater returns [pp. 384 Table 12.2, U.S. university endowment size vs. real annual rate",
+          "ended_with_eos": false,
+          "format_ok": false,
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "5710f4b8b654c5140001fa49",
+          "question": "In what year was the agreement to allow the Saarland settlement reached?",
+          "references": [
+            "1604",
+            "1604",
+            "1604"
+          ],
+          "generated_text": " 1604.",
+          "ended_with_eos": true,
+          "format_ok": true,
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "57274e975951b619008f87fb",
+          "question": "Many construction companies are now placing more emphasis on what?",
+          "references": [
+            "establishing relationships with other necessary participants through the design-build process",
+            "establishing relationships with other necessary participants",
+            "establishing relationships with other necessary participants"
+          ],
+          "generated_text": " establishing relationships with other necessary participants through the design-build process.",
+          "ended_with_eos": true,
+          "format_ok": true,
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "57264228ec44d21400f3dcf6",
+          "question": "Who founded Telnet ",
+          "references": [
+            "Larry Roberts",
+            "ARPA IPTO director Larry Roberts",
+            "Larry Roberts"
+          ],
+          "generated_text": " Larry Roberts.",
+          "ended_with_eos": true,
+          "format_ok": true,
+          "exact_match": 1.0,
+          "f1": 1.0
+        }
+      ]
+    }
+  }
+}
